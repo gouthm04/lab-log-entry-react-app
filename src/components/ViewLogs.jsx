@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
+import NavBar from "./NavBar";
+import "./Common.css";
 
 const ViewLogs = () => {
   const [logs, setLogs] = useState([]);
@@ -18,7 +20,7 @@ const ViewLogs = () => {
   return (
     <div>
       
-
+      <NavBar/>
       <div className="container mt-4">
         <div className="row">
           <div className="col-12">
